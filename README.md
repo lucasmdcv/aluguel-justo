@@ -25,7 +25,7 @@ O resultado mostra se o preço pedido está **abaixo, justo, acima ou muito acim
 
 ## 🖥️ Demo
 
-**[→ Acessar o app ao vivo]([https://seu-projeto.netlify.app](https://aluguel-justo-example.netlify.app/))**
+**[→ Acessar o app ao vivo]([https://seu-projeto.netlify.app](https://aluguel-justo-example.netlify.app/)**
 
 ---
 
